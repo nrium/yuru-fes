@@ -247,6 +247,23 @@
   }
   @media (hover:hover){.map-link:hover{background:var(--pink-pale)}}
   .map-link:active{transform:translateY(1px)}
+  /* 参加者一覧への大きめリンクボタン（開催情報の枠の下） */
+  .charalist-btn{
+    display:flex;align-items:center;justify-content:center;
+    max-width:520px;
+    margin:0 auto;
+    padding:16px 24px;
+    background:var(--pink);
+    color:#fff !important;
+    font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+    text-decoration:none;
+    border:1px solid var(--pink-deep);
+    border-radius:999px;
+    box-shadow:0 6px 16px rgba(233,30,99,.22);
+    transition:background .15s ease,transform .15s ease;
+  }
+  @media (hover:hover){.charalist-btn:hover{background:var(--pink-deep)}}
+  .charalist-btn:active{transform:translateY(1px)}
 
   .cta{
     display:inline-flex;align-items:center;justify-content:center;gap:8px;
@@ -1095,6 +1112,7 @@
       </dl>
       <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC%E5%8E%9F%E5%AE%BF%20WEST%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E7%A5%9E%E5%AE%AE%E5%89%8D3-20-18" target="_blank" rel="noopener">マップを見る</a>
     </div>
+    <a class="charalist-btn" href="https://nrium.github.io/yuru-fes/charalist.html" target="_blank" rel="noopener">参加者一覧を見る</a>
   </header>
 
   <!-- ===== お知らせ ===== -->
@@ -1104,6 +1122,7 @@
       <h2>お知らせ</h2>
     </div>
     <ul class="merit-list news-list">
+      <li>12/18 参加者一覧のページを公開しました</li>
       <li>11/29 入稿データの作り方詳細とテンプレートを掲載しました</li>
       <li>11/25 入稿についての詳細を追記しました</li>
       <li>11/16 募集を開始しました</li>
