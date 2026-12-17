@@ -930,6 +930,13 @@
     border-color:var(--pink-deep);
     color:#fff !important;
   }
+  /* 参加者一覧のボタンだけ、濃すぎないピンクで色付けする */
+  .sticky-nav a.nav-chara{
+    background:var(--pink-mid);
+    border-color:var(--pink-mid);
+    color:var(--pink-deep);
+  }
+  @media (hover:hover){.sticky-nav a.nav-chara:hover{background:var(--pink);color:#fff}}
   @media (max-width:520px){
     .sticky-nav a{font-size:.74rem;padding:6px 2px}
   }
@@ -1078,7 +1085,7 @@
     <a href="https://nrium.github.io/yuru-fes/submission.html" target="_blank" rel="noopener">入稿について</a>
     <a href="#faq">よくある質問</a>
     <a class="nav-apply" href="#flow">お申し込み</a>
-    <a href="https://nrium.github.io/yuru-fes/charalist.html" target="_blank" rel="noopener">参加者一覧</a>
+    <a class="nav-chara" href="https://nrium.github.io/yuru-fes/charalist.html" target="_blank" rel="noopener">参加者一覧</a>
     <a class="nav-pc" href="#contact">お問い合わせ</a>
   </div>
 </nav>
