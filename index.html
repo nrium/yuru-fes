@@ -925,7 +925,11 @@
   .sticky-nav a.nav-pc{display:none}
   .sticky-nav a:nth-child(3){flex:1.35 1 0}
   .sticky-nav a:nth-child(4){flex:1.1 1 0}
-  .sticky-nav a.nav-apply{
+    /* スマホ版メニューでは「入稿について」の「について」だけ文字を小さくする */
+  @media (max-width:1023px){
+    .sticky-nav .nav-small{font-size:.72em;letter-spacing:0}
+  }
+.sticky-nav a.nav-apply{
     background:var(--pink);
     border-color:var(--pink-deep);
     color:#fff !important;
@@ -1082,7 +1086,7 @@
   <div class="sticky-nav-inner">
     <a class="nav-pc" href="#top">トップに戻る</a>
     <a href="#guidelines">募集要項</a>
-    <a href="https://nrium.github.io/yuru-fes/submission.html" target="_blank" rel="noopener">入稿について</a>
+    <a href="https://nrium.github.io/yuru-fes/submission.html" target="_blank" rel="noopener">入稿<span class="nav-small">について</span></a>
     <a href="#faq">よくある質問</a>
     <a class="nav-apply" href="#flow">お申し込み</a>
     <a class="nav-chara" href="https://nrium.github.io/yuru-fes/charalist.html" target="_blank" rel="noopener">参加者一覧</a>
