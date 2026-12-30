@@ -1087,11 +1087,12 @@
   }
 
   /* 参加キャラクター（ランダム表示） */
-  .pickup-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 10px;list-style:none;margin:0;padding:0}
-  .pickup-item{text-align:center}
+  .pickup-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 10px;list-style:none;margin:0;padding:0}
+  .pickup-item{text-align:center;min-width:0}
+  .pickup-icon{display:block;margin:0 auto}
   .pickup-item a{display:block;text-decoration:none;color:var(--ink)}
   .pickup-icon{width:100%;max-width:150px;aspect-ratio:1/1;border-radius:50%;object-fit:cover;border:3px solid var(--pink-pale);box-shadow:var(--shadow)}
-  .pickup-name{margin:8px 0 0;font-weight:700;font-size:1rem;white-space:nowrap}
+  .pickup-name{margin:8px 0 0;font-weight:700;font-size:1rem;white-space:nowrap;overflow:hidden}
   .pickup-note{margin:18px 0 0;color:var(--ink-soft)}
   .pickup-more{margin:14px 0 0;text-align:right}
   .pickup-more a{display:inline-block;padding:10px 26px;border:2px solid var(--pink-mid);border-radius:999px;color:var(--pink-deep);font-weight:700;text-decoration:none;background:var(--surface)}
